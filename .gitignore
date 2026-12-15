@@ -1,0 +1,14 @@
+node_modules
+.nuxt
+.output
+.data
+.env
+.env.*
+!.env.example
+*.log
+
+# Private seminar infrastructure and local results
+/agents/
+/deploy/
+/infra/
+/testing/
